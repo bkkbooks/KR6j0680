@@ -1,0 +1,243 @@
+canonical_identifier: bkk:krp/KR6j0680/v1
+canonical_location: https://kanripo.org/bkk/KR6j0680/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楞嚴經合論
+  identifiers:
+    alt_id:
+    - X12n0272
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X12/X12n0272.xml
+    old_id: X12n0272
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0680_000.yaml, hash: 'sha256:d89c279c2aa4bb76554704b74be204193975ceac4a5329858346b0108e4a69a2'}
+  - {seq: 1, filename: KR6j0680_001.yaml, hash: 'sha256:77f47026b19f2a28aff512d934ab419aa97b2702e411bcc48604800c64ce136a'}
+  - {seq: 2, filename: KR6j0680_002.yaml, hash: 'sha256:e802534ebff90d7ffa8ad119d0296bcdc1afbd75a82d27ae798af24f0acff5bb'}
+  - {seq: 3, filename: KR6j0680_003.yaml, hash: 'sha256:779ca115efce1954d0a390f042dd2d9b7f1e30a09d4163e40ba2acbb3e0bedec'}
+  - {seq: 4, filename: KR6j0680_004.yaml, hash: 'sha256:d6bdccc2c805f1c4d6c9db0f1c7611c7c6e275b0f183ecd585788ffb23b9015b'}
+  - {seq: 5, filename: KR6j0680_005.yaml, hash: 'sha256:04ec56161de29dcc830762b4584a8668baa48e6d98c1fa8c65022251bbe09c4c'}
+  - {seq: 6, filename: KR6j0680_006.yaml, hash: 'sha256:4ead0b79945a86f42edbd9bc8dbdc57d20655c31e616037987e859f979dce991'}
+  - {seq: 7, filename: KR6j0680_007.yaml, hash: 'sha256:5953fd795eb76afa617961d0bf8bfa689a0e6aecff50dda15f9f16bd11172745'}
+  - {seq: 8, filename: KR6j0680_008.yaml, hash: 'sha256:73e60000040261548bf18a43928e7448f0743e8103468359b53593c710489e47'}
+  - {seq: 9, filename: KR6j0680_009.yaml, hash: 'sha256:351297f48f0ece2b792dd4e5f9759e674b0432c15127dc4dc70bda447a54450d'}
+  - {seq: 10, filename: KR6j0680_010.yaml, hash: 'sha256:c36d1d59769cb49f34ae1a136b28977be3d09937351cdc9ab0e5c1f6c1edb06e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0680_000.markers.yaml, hash: 'sha256:21feea6204e5c27702dfa165acb163d48e7960d033ef1df2eed7eba226f1fd67'}
+  - {seq: 1, role: markers, filename: assets/KR6j0680_001.markers.yaml, hash: 'sha256:b2108bf371523331adabe837c1cb7018cfc3d49e5de0249c0e84d0fb5b2bf5be'}
+  - {seq: 2, role: markers, filename: assets/KR6j0680_002.markers.yaml, hash: 'sha256:0233eb622e8bc1944659b903f20cf16f7ee5e386993e681fb24eaa19ed70150e'}
+  - {seq: 3, role: markers, filename: assets/KR6j0680_003.markers.yaml, hash: 'sha256:a1157a956f4d2b5389feae0508b4893bf239bd05955b629783a0eef7dc0e99b5'}
+  - {seq: 4, role: markers, filename: assets/KR6j0680_004.markers.yaml, hash: 'sha256:f230a581b959bf77e6b6a87df75050c053b1dedb585f600d0811eee50b1c5b76'}
+  - {seq: 5, role: markers, filename: assets/KR6j0680_005.markers.yaml, hash: 'sha256:135cc8a0b19db5f7e05d68c70f227ed8043d4943c6d3e0239e2bb11dbdd8d6d4'}
+  - {seq: 6, role: markers, filename: assets/KR6j0680_006.markers.yaml, hash: 'sha256:9e519caefade628d7802104463bdd360f2be69394156fe2ba8abe6579766de48'}
+  - {seq: 7, role: markers, filename: assets/KR6j0680_007.markers.yaml, hash: 'sha256:7824d2d30f18d9a67d098224db5878e4bed8de0d1acfd149267ea7dba245839a'}
+  - {seq: 8, role: markers, filename: assets/KR6j0680_008.markers.yaml, hash: 'sha256:ede91145c7a3e21f69f10b224fe1ae1095536eae931ec09b32fc1c70c4353030'}
+  - {seq: 9, role: markers, filename: assets/KR6j0680_009.markers.yaml, hash: 'sha256:d0ef33ddbd95fe6b410bf145f462413ec8600f3d36239eee8bffd64350b114ab'}
+  - {seq: 10, role: markers, filename: assets/KR6j0680_010.markers.yaml, hash: 'sha256:0542e38d95768a40229b0969f05a1a8a19765c788f03744636c0b00e259b7a3e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6j0680_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 272-A 大佛頂首楞嚴經合論序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6j0680_X_000-mulu-2
+    span:
+    - front
+    - 323
+    - 323
+  label: No. 272-B 大佛頂如來密因修證了義諸菩薩萬行首楞嚴經論序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6j0680_X_000-mulu-3
+    span:
+    - front
+    - 1208
+    - 1208
+  label: 楞嚴經合論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0680_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 13796
+  label: '大佛頂如來密因修證了義諸菩薩
+
+    萬行首楞嚴經合論卷第一
+
+    一名中印度那爛陀大道場經，於灌部錄出別行'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0680_X_001-mulu-1
+    span:
+    - body
+    - 137
+    - 137
+  label: 隨文合論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0680_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 12925
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合論卷第二'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0680_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 10919
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合論卷第三'
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6j0680_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 15953
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合論卷第四'
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6j0680_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 9655
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合論卷第五'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6j0680_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 9770
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合論卷第六'
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6j0680_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 13705
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合論卷第七'
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6j0680_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 14887
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合論卷第八'
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6j0680_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 13290
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合論卷第九'
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0680_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 11158
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    合論卷第十'
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0680_X_010-mulu-1
+    span:
+    - body
+    - 7883
+    - 7883
+  label: 統論
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0680_X_010-mulu-2
+    span:
+    - body
+    - 9545
+    - 9545
+  label: No. 272-C
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0680_X_010-mulu-3
+    span:
+    - body
+    - 10243
+    - 10243
+  label: No. 272-D 重開尊頂法論跋語
+  type: mulu
+  level: 1
+hash: sha256:e3861978867cc152e03b81db6afd07643326fa2dbb915c09243cd7527f22abc6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
