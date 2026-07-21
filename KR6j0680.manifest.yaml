@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6j0680_000.yaml, hash: 'sha256:7c6fd974e770ff4341d6bb8a2eb748c79a15b4f98500c1d54335e21b3da7f423'}
+  - {seq: 0, filename: KR6j0680_000.yaml, hash: 'sha256:5dfc87ab278afe275d985bb3ec4abdd2301879b49f016eb2d83eef9469837854'}
   - {seq: 1, filename: KR6j0680_001.yaml, hash: 'sha256:433f1f5a5470e35a79d5d9198be85402e3a5fc8e7c9e375cb59e4d3e75cc0416'}
   - {seq: 2, filename: KR6j0680_002.yaml, hash: 'sha256:cb4b2d5641fd187d955a048f651b5274cc98f8d4c7eb28c9d0c90cfcca2cec10'}
   - {seq: 3, filename: KR6j0680_003.yaml, hash: 'sha256:ea338785c28148a2a56e7dfb9da1c54f4cc0a6d664481761b85bc81d53f22012'}
@@ -33,7 +33,7 @@ assets:
   - {seq: 9, filename: KR6j0680_009.yaml, hash: 'sha256:cd4ca7417e4b2cc6decbc169da547975a9a5418805c887b3f415d4ff20d8c341'}
   - {seq: 10, filename: KR6j0680_010.yaml, hash: 'sha256:5bc67885e6a8992fc8bcfe6bc0dc9960f7d2c65235847b602d00fcdd25591ae9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0680_000.markers.yaml, hash: 'sha256:b435e61272d38cfcc7f80501080c7283599b02169b6bb5e85d823bb28682c0f0'}
+  - {seq: 0, role: markers, filename: assets/KR6j0680_000.markers.yaml, hash: 'sha256:5523e8d9872dc35099aedf91257f0ff34531d50abbc5dc6624219fcf3e5ce329'}
   - {seq: 1, role: markers, filename: assets/KR6j0680_001.markers.yaml, hash: 'sha256:b1dbfb9c582a0cfc542fb20f93463687879e0a0746d7a3e43e8a6a4bcd51e697'}
   - {seq: 2, role: markers, filename: assets/KR6j0680_002.markers.yaml, hash: 'sha256:604b439b942ee9cc86016a211cf40f56f4c09b8f58dd28faba27582514e6bb28'}
   - {seq: 3, role: markers, filename: assets/KR6j0680_003.markers.yaml, hash: 'sha256:289b844f7bbfe07498c003bb67e9ef797c4d00a3cfb16560637d641842cf35cd'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0680_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 272-A 大佛頂首楞嚴經合論序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0680_X_000-mulu-2
     span:
-    - front
+    - body
     - 323
     - 323
   label: No. 272-B 大佛頂如來密因修證了義諸菩薩萬行首楞嚴經論序
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0680_X_000-mulu-3
     span:
-    - front
+    - body
     - 1208
     - 1208
   label: 楞嚴經合論
@@ -237,7 +237,7 @@ table_of_contents:
   label: No. 272-D 重開尊頂法論跋語
   type: mulu
   level: 1
-hash: sha256:944e91a73cef7062586f3cf0dee6b12dd83bbc457ab2d37b26f13a2b9482b623
+hash: sha256:a7f38238ed6915c157549183a85aa77014fe2de4c5583c6d95102cbbebb20f91
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
